@@ -5,4 +5,4 @@
 ## Avenged Sevenfold
 * https://www.youtube.com/watch?v=94bGzWyHbu0&list=PLC44kcp5GeAo
 ## Simple Plan
-* https://www.youtube.com/watch?v=94bGzWyHbu0&list=PLC44kcp5GeAo
+* https://www.youtube.com/watch?v=H2M7zo8ZziE&list=PLTrooQAoH-yE
